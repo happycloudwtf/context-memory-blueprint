@@ -4,7 +4,11 @@ An independent [Agent Skill](https://agentskills.io/specification) for capturing
 
 ## Use it
 
-Load or copy [SKILL.md](SKILL.md) and its `references/` directory into your client's documented skill location. For proactive use, add a short reminder to a project instruction file your client actually reads. The skill is not a background listener, and installing it does not change your client's configuration or guarantee that it runs before compaction.
+```bash
+npx skills add happycloudwtf/context-memory-blueprint
+```
+
+Or load or copy [SKILL.md](SKILL.md) and its `references/` directory into your client's documented skill location. For proactive use, add a short reminder to a project instruction file your client actually reads. The skill is not a background listener, and installing it does not change your client's configuration or guarantee that it runs before compaction.
 
 For example, “Whenever you add a skill, add its install command to the hub” is a recurring project rule. Save it in the existing workspace instructions. “I think one CLI command per repository works” is a separate implementation suggestion to verify, not a second rule. An existing authoritative entry is enough; don't duplicate it in private notes.
 
